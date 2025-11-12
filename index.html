@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Bhazil!!!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    <div class="container" id="page1">
+        <h1>Happy Birthday, My Love! 💖</h1>
+        <p>Enter our anniversary date to continue:</p>
+        <input type="date" id="anniversaryDate">
+        <button onclick="checkDate()">Enter</button>
+    </div>
+
+    <div class="container hidden" id="page2">
+        <h1>Welcome To Your World! 🎉</h1>
+        <div class="options">
+            <button class="option-btn" onclick="showContent('letter')">💌 Letter For You</button>
+            <button class="option-btn" onclick="showContent('song')">🎵 Song For You</button>
+            <button class="option-btn" onclick="showContent('photo')">📸 Your Photos</button>
+        </div>
+    </div>
+
+    <div class="container hidden" id="page3">
+        <div class="content" id="content">
+            <!-- Konten akan diisi oleh JS -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
